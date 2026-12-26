@@ -1,0 +1,97 @@
+=== GOOG MARKET & NEWS SUMMARY ===
+Total Analyzed Headlines: 30
+Positive Impact News: 13 (43.3%)
+Negative Impact News: 17
+Neutral Impact News: 0
+========================================
+
+[Record #1 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: The White House has drafted an executive order for President Donald Trump’s signature that would instruct federal antitrust and law enforcement agencies to open investigations into the business practices of Alphabet Inc.’s Google Facebook Inc. and other social media companies.
+
+[Record #2 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: U.S. President Donald Trump on Wednesday renewed his attacks on technology companies and platforms including Twitter Inc Facebook Inc and Alphabet Inc’s Google saying they were “trying to silence” people.
+
+[Record #3 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: The Australian arm of Rupert Murdoch's News Corp (NWSA.O) called for an enforced break-up of Alphabet Inc's Google Inc (GOOGL.O) acknowledging the measure would involve global coordination but calling it necessary to preserve advertising and the news media.
+
+[Record #4 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: US Supreme Court postpones next set of arguments amid coronavirus outbreak The US Supreme Court had been set to hear arguments in 11 cases during the weeks of March 23 and March 30. Those cases include an $8 billion copyright clash between Alphabet Inc.’s Google and Oracle Corp. set for argument M
+
+[Record #5 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Google parent Alphabet Inc board faces lawsuit on allegations of sexual misconduct cover-up
+
+[Record #6 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: The giant American technology corporation Alphabet Inc.formerly Google was involved in regime change in Middle East for years and most recently assisting and encouraging opposition Syria Hillary Clinton emails revealed.
+
+[Record #7 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #8 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #9 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #10 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #11 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #12 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: تعيين الرئيس التنفيذي لشركة جوجل في مجلس إدارة Alphabet Inc.
+
+[Record #13 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Australia's competition regulator says it has five investigations afoot as a result of its examination of the market power and public influence of tech giants such as Facebook Inc and Alphabet Inc's Google.
+
+[Record #14 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Alphabet Inc. (A) with price gains
+
+[Record #15 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Alphabet Inc Google's New CEO Sundar Pichai - Everything Explained
+
+[Record #16 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Internet giant Alphabet Inc the new holding company for Google expects to begin delivering packages to consumers via drones sometime in 2017
+
+[Record #17 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Alphabet Inc. (C) with share price losses of 0.7 percent
+
+[Record #18 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Alphabet Inc. (C) is up 1 percent
+
+[Record #19 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Digital Advertising Market – Industry Analysis Size Share Growth Trends and Forecast 2026 | Alibaba Amazon Facebook Inc Alphabet Microsoft Corporation Sina Nokia Corporation Tencent Twitter and Apple Inc.
+
+[Record #20 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: One of Warren Buffett's and Charlie Munger's biggest regrets was not buying shares of Google owner Alphabet Inc.
+
+[Record #21 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: googul #Japan #Software as a Service (SaaS) #Market Projected to Grow at a CAGR of 19.3% by 2027|#Microsoft Corporation Alphabet Inc. #IBM googul.xyz
+
+[Record #22 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Alphabet Inc. (C) with little movement
+
+[Record #23 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Digital Advertisement (Advertising) Market 2020 | Key Players - Alibaba Amazon Facebook Inc Alphabet Microsoft Corporation Sina Nokia Corporation Tencent Twitter and Apple Inc
+
+[Record #24 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: Digital Advertising Market – Industry Analysis Size Share Growth Trends and Forecast 2026 | Alibaba Amazon Facebook Inc Alphabet Microsoft Corporation Sina Nokia Corporation Tencent Twitter and Apple Inc.
+
+[Record #25 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Google is restructuring and will become officially known as Alphabet Inc. It will comprise of Google and many other smaller companies. Google also gets a new CEO.
+
+[Record #26 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Google Inc to become Alphabet Inc in shakeup
+
+[Record #27 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: Google parent Alphabet Inc. is poised to become the world’s most valuable company taking the crown away from Silicon Valley rival Apple Inc. after reporting higher profit and sales fueled by a booming advertising business that’s supporting ambitious new projects.
+
+[Record #28 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: The White House has drafted an executive order for President Donald Trump’s signature that would instruct federal antitrust and law enforcement agencies to open investigations into the business practices of Alphabet Inc.’s Google Facebook Inc. and other social media companies.
+
+[Record #29 | Ticker: GOOG | Market Impact: Positive (Stock Price Increased)]
+Headline: U.S. President Donald Trump on Wednesday renewed his attacks on technology companies and platforms including Twitter Inc Facebook Inc and Alphabet Inc’s Google saying they were “trying to silence” people.
+
+[Record #30 | Ticker: GOOG | Market Impact: Negative (Stock Price Decreased)]
+Headline: The Australian arm of Rupert Murdoch's News Corp (NWSA.O) called for an enforced break-up of Alphabet Inc's Google Inc (GOOGL.O) acknowledging the measure would involve global coordination but calling it necessary to preserve advertising and the news media.
+

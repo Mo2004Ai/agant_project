@@ -1,0 +1,37 @@
+=== AMZN MARKET & NEWS SUMMARY ===
+Total Analyzed Headlines: 10
+Positive Impact News: 4 (40.0%)
+Negative Impact News: 6
+Neutral Impact News: 0
+========================================
+
+[Record #1 | Ticker: AMZN | Market Impact: Positive (Stock Price Increased)]
+Headline: Europe is considering a sweeping new law that would force Internet companies like Amazon.com and Facebook to obtain explicit consent from consumers about the use of their personal data delete that data forever at the consumer’s request and face fines for failing to comply.
+
+[Record #2 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: Chinese social media users directed their fury at online retailer Amazon.com on Aug. 15 after discovering T-shirts on its website sporting slogans that support anti-government protesters in Hong Kong.
+
+[Record #3 | Ticker: AMZN | Market Impact: Positive (Stock Price Increased)]
+Headline: PayPal Amazon.com Visa and MasterCard may have instantly crumbled under government pressure to drop WikiLeaks but other companies some of them small independent start-ups haven't wussed out and are helping to keep WikiLeaks afloat by providing funding sources and hosting the site
+
+[Record #4 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: Don't buy gifts from tax-dodging Amazon say group of UK MPs Who have started a boycott of Amazon.com.
+
+[Record #5 | Ticker: AMZN | Market Impact: Positive (Stock Price Increased)]
+Headline: Amazon.com on Friday disclosed Iranian business ties that may have violated U.S. sanctions warning that it may be penalized after a regulatory review of the activities
+
+[Record #6 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: Chinese Hackers Attack "Pro Hong Kong" T Shirts on Amazon.com - At this Moment
+
+[Record #7 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: Amazon.com opens its own rainforest in Seattle
+
+[Record #8 | Ticker: AMZN | Market Impact: Positive (Stock Price Increased)]
+Headline: Feds arrest Russian hacker suspected of cyberattack on Amazon: 25-year old Dmitry Zubaka who US officials accuse of carrying out an attack on retail giant Amazon.com in 2008 was arrested in Cyprus. US Justice Department has confirmed it will be seeking extradition
+
+[Record #9 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: The British jihadists who bought 'Islam for Dummies' off Amazon.com
+
+[Record #10 | Ticker: AMZN | Market Impact: Negative (Stock Price Decreased)]
+Headline: Bilderberg Group 2011: Full Official Attendee List | People like Jeff Bezos; Amazon.com Henry Kissinger and the Chairman of the Neslte corporation all in attendance
+

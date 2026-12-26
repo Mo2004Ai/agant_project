@@ -1,0 +1,97 @@
+=== AAPL MARKET & NEWS SUMMARY ===
+Total Analyzed Headlines: 30
+Positive Impact News: 13 (43.3%)
+Negative Impact News: 17
+Neutral Impact News: 0
+========================================
+
+[Record #1 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple Inc and its main contract manufacturing Foxconn agreed to tackle violations of conditions among the 1.2 million workers assembling iPhones and iPads in a landmark decision that could change the way Western companies do business in China.
+
+[Record #2 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: European Union regulators who slapped Apple Inc. with a 13 billion-euro ($14.6 billion) tax bill are examining allegations that Ikea dodged at least 1 billion euros in taxes over the past six years.
+
+[Record #3 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: The EU's ruling that Apple Inc must pay a huge tax bill to Ireland was clearly based on facts and existing rules and was not a decision aimed against the United States European Commission President Jean-Claude Juncker said on Sunday.
+
+[Record #4 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Russia wants Apple SAP to cooperate against foreign spying: Russia has proposed that Apple Inc and SAP hand the government access to their source code to make sure their widely used products are not tools for spying on state institutions.
+
+[Record #5 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: U.S. Companies Are Stashing $2.1 Trillion Overseas to Avoid Taxes. Microsoft Corp. Apple Inc. Google Inc. and five other tech firms now account for more than a fifth of the $2.10 trillion in profits that U.S. companies are holding overseas.
+
+[Record #6 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: The top U.N. human rights official warned on Friday that U.S. officials risked opening a "Pandora's Box" in the case against Apple Inc that could infringe the rights of millions worldwide and ease the way for authoritarian rulers and criminal hackers.
+
+[Record #7 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Google to form health company called Calico headed by Apple Inc and Genentech Chairman Art Levinson
+
+[Record #8 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: With tariffs looming Apple remains dependent on China. Tapping factories in Brazil and India has not lessened Apple Inc.’s dependence on China the company’s supply chain data shows.
+
+[Record #9 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Apple Inc said none of its operations were moved from Ireland and that changes made to its corporate structure in 2015 were specially designed to preserve tax payments to the United States and not to reduce taxes anywhere else.
+
+[Record #10 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: U.S. authorities charged a former Apple Inc employee with stealing trade secrets on Monday accusing him of downloading a blueprint related to a self-driving car to a personal laptop before trying to flee the country for China according to a criminal complaint filed in federal court.
+
+[Record #11 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Foxconn’s Billionaire Founder Urges Apple to Move Plants From China - The billionaire founder of Apple Inc.’s largest supplier asked the U.S. company to move part of its sprawling production chain from China to neighboring Taiwan.
+
+[Record #12 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple Inc said none of its operations were moved from Ireland and that changes made to its corporate structure in 2015 were specially designed to preserve tax payments to the United States and not to reduce taxes anywhere else.
+
+[Record #13 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Chief of Taiwan's Foxconn says rise of protectionism unavoidable - The head of Foxconn the world's largest contract manufacturer of electronic goods and a major Apple Inc supplier said on Sunday that the rise of protectionism is unavoidable.
+
+[Record #14 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Steve Jobs resigns as CEO named chairman: Silicon Valley legend Steve Jobs on Wednesday resigned as chief executive of Apple Inc in a stunning move at the technology giant he co-founded in a garage.
+
+[Record #15 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: A student is suing Apple Inc for $1bn (£0.77bn) claiming that its in-store AI led to his mistaken arrest
+
+[Record #16 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: India reluctant to give special tax incentives to Apple - India is resisting Apple Inc.'s demand for tax incentives to make iPhones in the country with the trade minister saying on Thursday that New Delhi may not make exceptions for the U.S. tech giant.
+
+[Record #17 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple: China Agent Forged Papers for Underage Workers -- Apple Inc. said a Chinese labor agent forged documents on behalf of underage workers as the world’s most-valuable company seeks to improve conditions at suppliers making iPhones iPads and Macs.
+
+[Record #18 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Foxconn Technology Group maker of Apple Inc. (AAPL)’s iPhone and Dell Inc. (DELL) computers had an explosion and fire at a plant in southwest China’s Sichuan province yesterday that killed two people and injured 16.
+
+[Record #19 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Google Facebook Inc Microsoft Corp and about a dozen other internet companies will file a joint legal brief asking a judge to support Apple Inc in its encryption battle with the US government.
+
+[Record #20 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple Inc. was told to pay $532.9 million after a federal jury said the company’s iTunes software used a Texas company’s patented inventions without permission
+
+[Record #21 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: US Company GPNE Crop sues Apple Inc for patent infringement in China.
+
+[Record #22 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Apple Microsoft Targets of Chinese Media in U.S. Spat. China’s state-run media stepped up criticism of U.S. technology companies including Apple Inc. and Microsoft Corp. as tensions escalate over cyberspying and hacking allegations.
+
+[Record #23 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple Inc. Creates Energy Company To Sell Renewable Power Direct To Consumers | Apple claims that it powers 93 percent of its operations (offices retail stores data centers) using renewable energy thanks to the company's investment in solar energy
+
+[Record #24 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Steve Jobs Resigns As The CEO Of AppleInc
+
+[Record #25 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Apple cleaning up act in China with more renewable energy | Apple Inc. estimates 20 million metric tons of greenhouse gas pollution will be avoided as more of its suppliers rely on renewable energy between now and 2020. That's like having four million fewer cars on the road for a year.
+
+[Record #26 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Chaikin Stock Report for Apple Inc. $AAPL 12-28-11
+
+[Record #27 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: AAPL Apple Inc Stock Message Board News Social Network
+
+[Record #28 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: Apple Inc. has agreed to allow Taiwan consumers a seven-day free trial period for apps.
+
+[Record #29 | Ticker: AAPL | Market Impact: Positive (Stock Price Increased)]
+Headline: Apple Inc. replaces Samsung with TSMC...
+
+[Record #30 | Ticker: AAPL | Market Impact: Negative (Stock Price Decreased)]
+Headline: COO Tim Cook has been named Acting CEO of Apple Inc.
+
